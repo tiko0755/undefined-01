@@ -1,136 +1,103 @@
 {
-    "label": "File Editor",
-    "content": {
+  "label": "USI332 PCBA测试(PVT)",
+  "children": [
+    {
+      "label": "DUT Template",
+      "content": {
         "toolbox": {
-            "kind": "flyoutToolbox",
-            "contents": [
-                {
-                    "kind": "button",
-                    "text": "上传",
-                    "callbackKey": "onClickSave",
-                    "css":""
-                },
-                {
-                    "kind": "button",
-                    "text": "另存",
-                    "callbackKey": "onClickSaveAs",
-                    "css":""
-                },
-                {
-                    "kind": "button",
-                    "text": "删除",
-                    "callbackKey": "onClickDelete",
-                    "css":""
-                },
-                {
-                    "kind": "button",
-                    "text": "应用",
-                    "callbackKey": "onClickApply",
-                    "css":""
-                }
-            ]
+          "kind": "flyoutToolbox",
+          "contents": [
+            {
+              "kind": "block",
+              "type": "place_terminate_gpio"
+            },
+            {
+              "kind": "block",
+              "type": "place_terminate_pin"
+            },
+            {
+              "kind": "block",
+              "type": "place_terminate_uart"
+            }
+          ]
         },
         "workspace": {},
         "code": ""
+      }
     },
-    "children": [
-        {
-            "label": "DUT Template",
-            "content": {
-                "toolbox": {
-                    "kind": "flyoutToolbox",
-                    "contents": [
-                        {
-                            "kind": "block",
-                            "type": "place_terminate_gpio"
-                        },
-                        {
-                            "kind": "block",
-                            "type": "place_terminate_pin"
-                        },
-                        {
-                            "kind": "block",
-                            "type": "place_terminate_uart"
-                        }
-                    ]
-                },
-                "workspace": {},
-                "code": ""
-            }
-        },
-        {
-            "label": "Components",
-            "content": {
-            "toolbox": {
-                "kind": "flyoutToolbox",
-                "contents": [
-                    {
-                        "kind": "block",
-                        "type": "place_terminate_gpio"
-                    },
-                    {
-                        "kind": "block",
-                        "type": "place_terminate_uart"
-                    }
-                ]
+    {
+      "label": "Components",
+      "content": {
+        "toolbox": {
+          "kind": "flyoutToolbox",
+          "contents": [
+            {
+              "kind": "block",
+              "type": "place_terminate_gpio"
             },
+            {
+              "kind": "block",
+              "type": "place_terminate_uart"
+            }
+          ]
+        },
+        "workspace": {},
+        "code": ""
+      }
+    },
+    {
+      "label": "Connections",
+      "content": {
+        "toolbox": {
+          "kind": "flyoutToolbox",
+          "contents": [
+            {
+              "kind": "block",
+              "type": "place_terminate_gpio"
+            },
+            {
+              "kind": "block",
+              "type": "place_terminate_uart"
+            }
+          ]
+        },
+        "workspace": {},
+        "code": ""
+      }
+    },
+    {
+      "label": "Test Plans",
+      "content": {
+        "toolbox": {},
+        "workspace": {},
+        "code": ""
+      },
+      "children": [
+        {
+          "label": "Procure 1",
+          "content": {
+            "toolbox": {},
             "workspace": {},
             "code": ""
-            }
+          }
         },
         {
-            "label": "Connections",
-            "content": {
-            "toolbox": {
-                "kind": "flyoutToolbox",
-                "contents": [
-                    {
-                        "kind": "block",
-                        "type": "place_terminate_gpio"
-                    },
-                    {
-                        "kind": "block",
-                        "type": "place_terminate_uart"
-                    }
-                ]
-            },
+          "label": "Procure 2",
+          "content": {
+            "toolbox": {},
             "workspace": {},
             "code": ""
-            }
+          }
         },
         {
-            "label": "Test Plans",
-            "content": {
-                "toolbox": {},
-                "workspace": {},
-                "code": ""
-            },
-            "children": [
-                {
-                    "label": "Procure 1",
-                    "content": {
-                        "toolbox": {},
-                        "workspace": {},
-                        "code": ""
-                    }
-                },
-                {
-                    "label": "Procure 2",
-                    "content": {
-                        "toolbox": {},
-                        "workspace": {},
-                        "code": ""
-                    }
-                },
-                {
-                    "label": "Procure 3",
-                    "content": {
-                        "toolbox": {},
-                        "workspace": {},
-                        "code": ""
-                    }
-                }
-            ]
+          "label": "Procure 3",
+          "content": {
+            "toolbox": {},
+            "workspace": {},
+            "code": ""
+          }
         }
-    ]
+      ]
+    }
+  ]
 }
