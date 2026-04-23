@@ -9,21 +9,52 @@
           "contents": [
             {
               "kind": "block",
-              "type": "place_terminate_gpio"
+              "type": "place_terminate_gpio",
+              "enabled": true
             },
             {
               "kind": "block",
-              "type": "place_terminate_pin"
+              "type": "place_terminate_pin",
+              "enabled": true
             },
             {
               "kind": "block",
-              "type": "place_terminate_uart"
+              "type": "place_terminate_uart",
+              "enabled": true
             }
           ]
         },
-        "workspace": {},
-        "code": ""
-      }
+        "workspace": {
+          "blocks": {
+            "languageVersion": 0,
+            "blocks": [
+              {
+                "type": "place_terminate_gpio",
+                "id": "yc1@]?(fiQ7gpBVfoKIx",
+                "x": -730,
+                "y": -530,
+                "fields": {
+                  "opt": "T@OUT_RELAY",
+                  "label": "default"
+                },
+                "next": {
+                  "block": {
+                    "type": "place_terminate_gpio",
+                    "id": "D~lac23S#!~5r[{jMk6`",
+                    "fields": {
+                      "opt": "T@OUT_RELAY",
+                      "label": "default"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "code": "hello,place_terminate_gpiohello,place_terminate_gpio"
+      },
+      "id": "cmo8hszg30001bwomb45igtm1",
+      "important": true
     },
     {
       "label": "Components",
@@ -43,7 +74,9 @@
         },
         "workspace": {},
         "code": ""
-      }
+      },
+      "id": "cmo8hszg30002bwomcrij4zek",
+      "important": true
     },
     {
       "label": "Connections",
@@ -63,7 +96,9 @@
         },
         "workspace": {},
         "code": ""
-      }
+      },
+      "id": "cmo8hszg30003bwom4p8w9iv2",
+      "important": true
     },
     {
       "label": "Test Plans",
@@ -79,7 +114,9 @@
             "toolbox": {},
             "workspace": {},
             "code": ""
-          }
+          },
+          "id": "cmo8hszg40005bwom0jjv241y",
+          "important": true
         },
         {
           "label": "Procure 2",
@@ -87,7 +124,9 @@
             "toolbox": {},
             "workspace": {},
             "code": ""
-          }
+          },
+          "id": "cmo8hszg40006bwomgg0r6lva",
+          "important": true
         },
         {
           "label": "Procure 3",
@@ -95,9 +134,15 @@
             "toolbox": {},
             "workspace": {},
             "code": ""
-          }
+          },
+          "id": "cmo8hszg40007bwomazpy5qvp",
+          "important": true
         }
-      ]
+      ],
+      "id": "cmo8hszg30004bwomgr7s4k1z",
+      "important": true
     }
-  ]
+  ],
+  "id": "cmo8hszg20000bwomhhqn8aeq",
+  "important": true
 }
