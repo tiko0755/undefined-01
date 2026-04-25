@@ -53,8 +53,7 @@
         },
         "code": "hello,place_terminate_gpiohello,place_terminate_gpio"
       },
-      "id": "cmo8hszg30001bwomb45igtm1",
-      "important": true
+      "id": "cmo8hszg30001bwomb45igtm1"
     },
     {
       "label": "Components",
@@ -75,8 +74,7 @@
         "workspace": {},
         "code": ""
       },
-      "id": "cmo8hszg30002bwomcrij4zek",
-      "important": true
+      "id": "cmo8hszg30002bwomcrij4zek"
     },
     {
       "label": "Connections",
@@ -97,8 +95,7 @@
         "workspace": {},
         "code": ""
       },
-      "id": "cmo8hszg30003bwom4p8w9iv2",
-      "important": true
+      "id": "cmo8hszg30003bwom4p8w9iv2"
     },
     {
       "label": "Test Plans",
@@ -115,8 +112,7 @@
             "workspace": {},
             "code": ""
           },
-          "id": "cmo8hszg40005bwom0jjv241y",
-          "important": true
+          "id": "cmo8hszg40005bwom0jjv241y"
         },
         {
           "label": "Procure 2",
@@ -125,8 +121,7 @@
             "workspace": {},
             "code": ""
           },
-          "id": "cmo8hszg40006bwomgg0r6lva",
-          "important": true
+          "id": "cmo8hszg40006bwomgg0r6lva"
         },
         {
           "label": "Procure 3",
@@ -135,14 +130,11 @@
             "workspace": {},
             "code": ""
           },
-          "id": "cmo8hszg40007bwomazpy5qvp",
-          "important": true
+          "id": "cmo8hszg40007bwomazpy5qvp"
         }
       ],
-      "id": "cmo8hszg30004bwomgr7s4k1z",
-      "important": true
+      "id": "cmo8hszg30004bwomgr7s4k1z"
     }
   ],
-  "id": "cmo8hszg20000bwomhhqn8aeq",
-  "important": true
+  "id": "cmo8hszg20000bwomhhqn8aeq"
 }
